@@ -1,0 +1,27 @@
+The base-b irrationality exponent of log r is one (Lean 4 + Mathlib)
+Copyright 2026 Shawn Krisman
+
+This project contains and adapts third-party material licensed under the Apache License,
+Version 2.0 (a copy is in LICENSE and in vendor/rational_log/LICENSE).
+
+1. vendor/rational_log/
+   r52367950-max/rational-log-irrationality, commit f8f03e21a68eada5e94390d1ea0692dba9a83b2b,
+   directory lean-oai017/portable_project, copied unmodified (only its build directory was
+   omitted), together with its LICENSE (Apache-2.0, code), LICENSE-DOCS.md (CC BY 4.0, prose),
+   NOTICE and README.md. That project reuses OpenAI's openai/math (OAI017) Lean code at commit
+   adc7f1241b42e322a6451854ab7e4b4c146bf78a under Apache-2.0 (the files under
+   vendor/rational_log/OAI/); see vendor/rational_log/NOTICE.
+   https://github.com/r52367950-max/rational-log-irrationality
+   https://github.com/openai/math
+
+2. Files marked "Adapted from YinkaiYu/pi-base-b-irrationality-exponent (Apache-2.0)"
+   (in MuBLog/Yu/, MuBLog/Arith/, MuBLog/Param/, MuBLog/Cor/) are modified ports of Lean files
+   from Yin-Kai Yu's repository, commit e6b9f208e1f7d6c7d5499b630c069548b51b3bdd (Lean 4.36.0),
+   ported to Lean 4.34.1 and generalised from pi to logarithms of rationals. Each such file
+   names its source file.
+   https://github.com/YinkaiYu/pi-base-b-irrationality-exponent
+
+Mathlib is a separate dependency (Apache-2.0), fetched at commit
+d13f23b723b8a846827a245b89c10fc7d3f11612.
+
+No endorsement by any of the above authors is implied.
